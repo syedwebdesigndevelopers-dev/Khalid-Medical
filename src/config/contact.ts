@@ -25,4 +25,4 @@ export const HOURS_WEEKDAY = "Mon - Sat: 8:00 AM - 10:00 PM";
 export const HOURS_WEEKEND = "Sun: 9:00 AM - 6:00 PM";
 
 // Drug License Number
-// export const DRUG_LICENSE = "DL-2024-XXXXX";
+export const DRUG_LICENSE = "DL-2024-XXXXX";
